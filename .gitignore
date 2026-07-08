@@ -1,0 +1,16 @@
+# Secrets — never commit these
+config.json
+credentials.json
+token.json
+token.json.bak
+
+# Runtime state and logs
+state.json
+photo_sender.log
+photo_sender.log.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
